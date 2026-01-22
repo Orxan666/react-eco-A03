@@ -1,0 +1,46 @@
+.hero__section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: #adadad;
+    color: #ffffff;
+    p{
+        width: 70%;
+        margin: 25px 0  ;
+    }
+    button{
+        padding: 10px 20px;
+        background-color: #ff0000;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+}
+// =-------------------
+
+
+.trending_product{
+    padding: 5rem 0;
+    h1{
+        text-align: center;
+        margin: 25px 0;
+    }
+}
+
+.product-item-cart{
+text-align: center  ;
+
+}
+
+
+.oclockSection{
+    padding: 50px;
+    font-size: 50px;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/040/165/183/small/background-beige-studio-and-podium-with-shadow-coconut-palm-leaves-on-cement-floor-backdrop-background-3d-display-room-with-stand-concept-for-cosmetic-product-presentation-sale-vector.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}

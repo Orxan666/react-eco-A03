@@ -1,0 +1,29 @@
+.serviceSection {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+  margin: auto;
+  justify-content: space-between;
+  .box {
+    width: 20%;
+    margin: 25px 0;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 15px;
+    transform: scale(1);
+    transition: 0.2s ease-in-out;
+    &:hover {
+      transform: scale(1.1);
+    }
+
+    i {
+      padding: 10px;
+      background-color: black;
+      color: white;
+      margin-right: 15px;
+      font-size: 25px;
+      border-radius: 50%;
+    }
+  }
+}
